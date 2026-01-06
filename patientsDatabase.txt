@@ -1,0 +1,6 @@
+8518,kullu,Male,45,7896541230,kullu@gmail.com,#32, urban nagar, moga,diabetes,pollen,dust,A-,1230456987,Inpatient,,,kullu
+9970,Akshad,Male,18,7589022876,abc@gmail.com,Amritsar,0,,A-,4367435239,Visiting,,dr. sandeep,123
+6667,ifil,Others,85,7869543210,ifil@gmail.com,#32, urban nagar, mohali,na,na,AB-,5648971230,Visiting,,,ifil
+8772,Aman,Female,19,7865493210,aman@gmail.com,#32, Urban Nagar, Mohali,N.A.,N.A.,AB+,6532148970,Visiting,,,Aman@2005
+9494,Aman,Female,18,8976532410,aman@gmail.com,#32, Urban Nagar, Mohali,N.A.,N.A.,AB+,4986573201,Visiting,,,Aman@2003
+2370,tejbir,Male,45,9087654321,hgd@gmail.com,123 mohali,na,na,O+,9807654321,Visiting,na,na,kullu
